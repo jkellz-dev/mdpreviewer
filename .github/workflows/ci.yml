@@ -21,7 +21,7 @@ jobs:
           persist-credentials: false
       # mise installs hk and every linter it drives, so CI and a local
       # `mise run lint` run exactly the same checks.
-      - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
+      - uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
       # Install the toolchain rust-toolchain.toml pins before hk starts its
       # steps in parallel: two cargo steps that each trigger rustup's
       # first-use install race on the same download.
